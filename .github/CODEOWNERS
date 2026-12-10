@@ -1,0 +1,2 @@
+# Default owner for every path. Aikido also uses this to route findings to the team's Jira board (PENG).
+* @heyjobs/infrastructure
